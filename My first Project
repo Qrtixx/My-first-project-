@@ -1,0 +1,121 @@
+try:
+    age = int(input("Ведите ваш возрост: "))
+    import time
+    if age < 18 or age > 100:
+        time.sleep(0.5)
+        print("Ваш возрост не подходить")
+        exit()
+        
+    else:
+        print("всё нормально")
+except ValueError:
+    print("Только цифры")
+    exit()
+ 
+def win():
+    
+     print("Правильно!")
+    
+def los():
+     print("ты пройграл")   
+ 
+score = 0
+ 
+while True:
+     try:
+         
+         time.sleep(1)
+         print("давай проверим твою математику")
+         ot = int(input("Сколько 1+1="))
+         if ot == 2:
+             time.sleep(0.2)
+             win()
+             score += 1
+             break
+         else:
+             time.sleep(0.2)
+             los()
+             score -= 1
+     except ValueError:
+         print("только цифры")
+
+while True:
+     try:
+         
+         time.sleep(1)
+         print("давай проверим твою математику")
+         ot = int(input("Сколько 2×8="))
+         if ot == 16:
+             time.sleep(0.2)
+             win()
+             score += 1
+             print("2тест пройден!")
+             break
+         else:
+             time.sleep(0.2)
+             los()
+             score -= 1
+     except ValueError:
+         print("только цифры")
+         
+while True:
+     try:
+         
+         time.sleep(1)
+         print("давай проверим твою математику")
+         ot = int(input("Сколько 100÷2="))
+         if ot == 50:
+             time.sleep(0.2)
+             win()
+             score += 1
+             break
+             print("на этом всё")
+         else:
+             time.sleep(0.2)
+             los()
+             score -= 1
+     except ValueError:
+         print("только цифры")     
+try:
+    
+    print(1)
+except ValueError:
+    print(2)  
+finally:
+    
+    if score == 1:
+        print("плохая концовка")
+    if score == 2:
+        print("нейтральный концовка") 
+    if score == 3:
+        print("Лучшая концовка!")   
+    if score < 0:
+        print("у тебя проблемы с матиматикой")    
+        
+        
+        
+class Login:
+    def __init__(self):
+        self.login = None  
+
+    def log(self, login_name):
+        self.login = login_name  
+        print(f"Логин сохранён: {self.login}")
+
+    def get(self):
+        return self.login  
+
+
+user = Login()
+user.log(input("Придумайте логин: "))  
+
+while True:
+    ent = input("Введите логин для входа: ")
+    if ent == user.get():  
+        print("Логин найден!")
+        break
+    else:
+        print("Такого логина нет, попробуй ещё раз!")
+
+
+    
